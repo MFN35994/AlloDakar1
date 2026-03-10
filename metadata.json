@@ -1,0 +1,5 @@
+{
+  "name": "Allo Dakar",
+  "description": "Application de transport interurbain type VTC au Sénégal",
+  "requestFramePermissions": ["geolocation"]
+}
